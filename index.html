@@ -64,7 +64,7 @@ main{padding:4px 16px 60px}
 .ln{margin:6px 0 0;padding:0;list-style:none;font-size:15.5px}
 .ln li{padding:2px 0 2px 64px;text-indent:-64px}
 .ln li b.k{display:inline-block;width:58px;text-indent:0;font-size:12px;text-align:center;border-radius:4px;margin-right:6px;padding:1px 0}
-.k.do{background:var(--line);color:var(--ink)}.k.get{background:var(--gold);color:#1c1713}.k.skip{border:1px solid var(--mute);color:var(--mute)}.k.bld{background:var(--teal);color:#fff}.k.tip{background:transparent;color:var(--teal);border:1px solid var(--teal)}
+.k.do{background:var(--line);color:var(--ink)}.k.get{background:var(--gold);color:#1c1713}.k.skip{border:1px solid var(--mute);color:var(--mute)}.k.bld{background:var(--teal);color:#fff}.k.rw{border:1px solid var(--gold);color:var(--gold)}.k.pk{background:var(--ember);color:#fff}.k.tip{background:transparent;color:var(--teal);border:1px solid var(--teal)}
 .rs{background:var(--red);color:#fff;border-radius:4px;padding:0 5px;font-size:13px}
 .mmw{margin-bottom:6px}.mmt{font-size:12px;color:var(--mute);font-weight:700}
 svg.mm{display:block;width:100%;height:auto;max-height:300px;border-radius:8px}
@@ -120,9 +120,9 @@ s:[
 {z:"The Grim Tangle",lv:6,m:"e10,50 p50,46:Roots x90,50:Cemetery s50,88:Druid",do:["Summon Una at the roots; walk through during her song"],skip:["Rotten Druid (off-route)"]},
 {z:"Cemetery of the Eternals",lv:7,m:"e10,85 s20,20:Mausoleum s80,20:Tomb b50,50:Lachlann x90,80:Hunting Gr.",do:["Mausoleum first (Draven), then Tomb of the Consort (Asinia)","Open the Memorial Gate next to Lachlann and kill him"],tip:["Leave his ring on the ground to skip a cutscene"]},
 {z:"Hunting Grounds",lv:9,m:"e10,88 p12,14 p88,86 r82,18:Crowbell x50,8:Freythorn",do:["Hug a wall; points of interest sit near corners"],get:[["Crowbell (behind a swing gate by a sunken arena): +2 pts",{p:2}]]},
-{z:"Freythorn",lv:10,m:"e10,85 p20,30:Altar p50,70:Altar p82,28:Altar r52,40:King",do:["Light 3 altars: trails of darkness lead to the next one"],get:[["King in the Mists: +30 spirit",{s:30}]]},
+{z:"Freythorn",rw:["Lv 4 uncut Spirit Gem"],lv:10,m:"e10,85 p20,30:Altar p50,70:Altar p82,28:Altar r52,40:King",do:["Light 3 altars: trails of darkness lead to the next one"],get:[["King in the Mists: +30 spirit",{s:30}]]},
 {z:"Ogham Farmlands",lv:11,m:"e10,50 p55,50:Blockage r60,22:Lute x90,50",do:["Follow the main road to a blockage; lute is in huts behind broken carts"],get:[["Return lute to Una in town: +2 pts",{p:2}]],skip:["Crop Circle"]},
-{z:"Ogham Village",lv:12,m:"e10,80 r40,30:Tools b70,60:Executioner x90,16",do:["Renly's tools in the building with the anvil sign (Salvage Bench)","Kill the Executioner, free Leitis"]},
+{z:"Ogham Village",rw:["Blacksmith's chest: Artificer's Orb + Blank Rune"],lv:12,m:"e10,80 r40,30:Tools b70,60:Executioner x90,16",do:["Renly's tools in the building with the anvil sign (Salvage Bench)","Kill the Executioner, free Leitis"]},
 {z:"The Manor Ramparts",lv:13,m:"e10,85 p50,40:Gallows x88,14",do:["Do your main town visit here (sell, vendors)"],tip:["Click the hanged man at the Gallows from the floor below"]},
 {z:"Ogham Manor",lv:15,m:"e50,92 r30,66:Candlemass b50,14:Geonor",do:["Candlemass on the first floor, Count Geonor at the top"],get:[["Candlemass: +20 max life"]]}
 ]},
@@ -136,9 +136,9 @@ s:[
 {z:"Traitor's Passage",lv:19,m:"e10,50 p40,30:Seal b85,55:Balbala",do:["Follow the trail of papers; Ancient Seal is near a lore pillar","Kill Balbala: Balbala's Barya"]},
 {z:"The Halani Gates",lv:20,m:"e10,50 p35,50:Gate p55,50:Gate p75,50:Gate x92,50:Trial",do:["Summon Asala at the gates, fight Jamanra #1","Take the Trial of the Sekhemas waypoint"]},
 {z:"Trial of the Sekhemas",lv:22,do:["Run it with Balbala's Barya at lvl ~22"],get:[["Ascendancy points 1–2",{a:2}]]},
-{z:"Mastodon Badlands → Bone Pits",lv:23,m:"e10,85 r40,40:Hyenas s88,20:Bone Pits x88,80:Keth",do:["Kill hyenas for the Sun Clan Relic","Bone Pits: Iktab + Ekbab for Mastodon Tusks (do before Keth)"],skip:["Lightless Passage"]},
-{z:"Keth",lv:25,m:"e10,50 r60,40:Kabala s50,88:Lost City x90,30",do:["Snakes drop the Kabala Clan Relic"],get:[["Kabala, Constrictor Queen: +2 pts",{p:2}]],skip:["Ninth Treasure; Lost City/Buried Shrines optional"]},
-{z:"Valley of the Titans → Titan Grotto",lv:27,m:"e10,85 r40,60:Medallion p50,20:Seals x88,30:Grotto",do:["Both relics at the Medallion","Activate 3 Ancient Seals, then kill Zalmarath in the Grotto (Flame Ruby)"],get:[["Medallion: +1 charm slot + charm bonus (swappable)"]]},
+{z:"Mastodon Badlands → Bone Pits",rw:["Zarka: Lv 2 uncut Support Gem"],lv:23,m:"e10,85 r40,40:Hyenas s88,20:Bone Pits x88,80:Keth",do:["Kill hyenas for the Sun Clan Relic","Bone Pits: Iktab + Ekbab for Mastodon Tusks (do before Keth)"],skip:["Lightless Passage"]},
+{z:"Keth",rw:["Lost City → Buried Shrines: Essence of Water to Zarka = Lv 2 uncut Support Gem"],lv:25,m:"e10,50 r60,40:Kabala s50,88:Lost City x90,30",do:["Snakes drop the Kabala Clan Relic"],get:[["Kabala, Constrictor Queen: +2 pts",{p:2}]],skip:["Ninth Treasure; Lost City/Buried Shrines optional"]},
+{z:"Valley of the Titans → Titan Grotto",pick:["Charm charges (more uptime) or charm duration. Swappable at the altar"],rw:["Zarka after Zalmarath: Lv 2 uncut Support Gem"],lv:27,m:"e10,85 r40,60:Medallion p50,20:Seals x88,30:Grotto",do:["Both relics at the Medallion","Activate 3 Ancient Seals, then kill Zalmarath in the Grotto (Flame Ruby)"],get:[["Medallion: +1 charm slot + charm bonus (swappable)"]]},
 {z:"Deshar",lv:28,m:"e10,85 p14,50:Artificer r50,40:Letter x90,14",do:["Final Letter at the foot of a round building; brick path leads to the exit"],get:[["Final Letter to Shambrin in town: +2 pts",{p:2}]],tip:["Skeleton with an Artificer's Orb on an outer wall near the entrance"]},
 {z:"Path of Mourning",lv:29,m:"e10,85 p35,60:Gap p65,40:Gap x90,14",do:["Many gaps: leap or dash saves the most time"]},
 {z:"The Spires of Deshar",lv:30,m:"e50,92 c50,55:CP r22,40:Shrine b50,12:Tor Gul",do:["Stay in line with the entrance; at the fork take the checkpoint side","Kill Tor Gul (hard fight)"],get:[["Sisters of Garukhan shrine: +10% lightning res (easy to miss)",{l:10}]]},
@@ -151,14 +151,14 @@ build:["Second ascension at the Trial of Chaos (lvl ~38)", "Cap resistances befo
 s:[
 {z:"Sandswept Marsh",lv:33,m:"e10,85 r40,40:Orok camp x90,14",do:["Talk to the Hooded One","Orok Campsite (fire in the marsh): basket has a Lesser Jeweller's Orb"],skip:["Rootdredge"]},
 {z:"Jungle Ruins",lv:34,m:"e10,85 w30,70:WP s30,50:Venom Crypts r55,40:Silverfist x90,14:Barrens",do:["Silverfist roams inside a ring of stone ruins","Vaal Beacon 1/6"],get:[["Mighty Silverfist: +2 pts",{p:2}]],tip:["Venom Crypts door is beside the waypoint; Barrens exit on the outer edge, opposite the town route"]},
-{z:"The Venom Crypts",lv:34,do:["Short dead end: Venom Vial to Servi in town","Vaal Beacon 2/6"],get:[["Pick stun / ailment threshold / mana regen (final)"]]},
+{z:"The Venom Crypts",pick:["Stone if you die to stuns, Veil if to freeze/shock, Clarity if mana-starved (final)"],lv:34,do:["Short dead end: Venom Vial to Servi in town","Vaal Beacon 2/6"],get:[["Pick stun / ailment threshold / mana regen (final)"]]},
 {z:"Infested Barrens",lv:35,m:"e10,85 p50,50:Alva x90,10:Wetlands",do:["Find Alva, waypoint, Beacon 3/6","Wetlands exit lies along the outer wall: hug it"]},
 {z:"Chimeral Wetlands",lv:36,m:"e10,85 b50,40:Xyclucian s88,70:Temple x90,14",do:["Kill Xyclucian: Chimeral Inscribed Ultimatum; Beacon 4/6","Step into the Temple of Chaos entrance for its waypoint"]},
 {z:"Trial of Chaos",lv:38,do:["Run it with the Ultimatum at lvl ~38"],get:[["Ascendancy points 3–4",{a:2}]]},
 {z:"Jiquani's Machinarium",lv:39,m:"e10,85 p20,50:Core p40,85:Core r70,40:Blackjaw x90,14",do:["First Small Soul Core is in one of two side rooms near the entrance"],get:[["Blackjaw: +10% fire res",{f:10}]]},
 {z:"Jiquani's Sanctum",lv:40,m:"e50,92 p14,40:Gen p86,40:Gen b50,14:Zicoatl",do:["Medium Cores sit toward the left or right generator","Kill Zicoatl: Large Soul Core; Beacon 5/6"],tip:["A missing core can move after a checkpoint reset"]},
 {z:"The Matlan Waterways",lv:41,m:"e10,85 p35,60:Plates w60,40:WP p70,20:Lever s88,80:Azak Bog",do:["Place the Large Core on the altar near the Jungle Ruins waypoint","Step on every plate, pull the Canal Lever; Beacon 6/6"],tip:["Waypoint is about half to two-thirds through"]},
-{z:"The Azak Bog",lv:42,m:"e10,85 p40,50:Effigies r80,20:Ignagduk",do:["Big open area with effigies before Ignagduk"],get:[["Ignagduk: +30 spirit",{s:30}]],tip:["Behind on level? Clear, reset at the checkpoint, clear again"]},
+{z:"The Azak Bog",rw:["Lv 10 uncut Spirit Gem", "Ignagduk's Ghastly Spear to Servi: charm of your choice"],lv:42,m:"e10,85 p40,50:Effigies r80,20:Ignagduk",do:["Big open area with effigies before Ignagduk"],get:[["Ignagduk: +30 spirit",{s:30}]],tip:["Behind on level? Clear, reset at the checkpoint, clear again"]},
 {z:"Drowned City → Apex of Filth",lv:43,m:"e10,85 s20,20:Molten Vault p50,60:Teal orb b50,30:Queen x90,14:Kopec",do:["Avoid the drifting teal orb","Queen of Filth is in the centre of the Apex"],skip:["Molten Vault (timed check) unless your damage is high: it unlocks the Reforging Bench"]},
 {z:"Temple of Kopec → Utzaal → Aggorat",lv:44,m:"e10,85 p14,14:Stairs p86,86:Stairs b50,50:Ketzuli x90,14",do:["Kopec: stairs up are in the corners","Utzaal: main road to Viper Napuatzi; Goliaths drop the Sacrificial Heart","Aggorat: altar is on the way"],get:[["Sacrificial Heart: +2 pts",{p:2}]],tip:["Portal out when Alva says Wait! to skip the scene"]},
 {z:"The Black Chambers",lv:45,m:"e10,85 b70,30:Testing Pit",do:["Doryani waits in the Testing Pit"]}
@@ -170,13 +170,13 @@ build:["Type /passives before Tavakai: skull icons = missed point bosses", "Pick
 s:[
 {z:"Kingsmarch",lv:46,do:["Farrow: Runeseeker; Ange: Hideout; Dannig: spikes","Eye of Hinekora opens only after you rescue Matiki from an island boss"],tip:["Islands go in almost any order; leave Arastas and Ngakanu last (levels rise as you go)"]},
 {z:"Isle of Kin → Volcanic Warrens",lv:46,m:"e10,85 r30,20:Torn piece b60,50:Mimok x88,30:Warrens",do:["Torn Map Piece from the Flayed Sailor on the coast","Kill Mimok (Beast Pen), then Krutog in the Warrens"],tip:["Fossilised chest at the Abandoned Delving Site: Lesser Jeweller's Orb"]},
-{z:"Kedge Bay → Journey's End",lv:47,m:"e10,85 r40,40:Ripped piece x90,14:Journey's End",do:["Ripped Map Piece (Dead Man's Chest)","Journey's End: Tujen, kill Hartlin, totems, Omniphobia"],get:[["Turn in to Tujen: +2 pts",{p:2}]]},
-{z:"Whakapanu Island",lv:47,m:"e10,85 r40,30:Frayed piece b70,70:Great White s88,20:Caverns",do:["Frayed Map Piece (Petrified Pirate)","Kill the Great White One: Shark Fin"],get:[["Shark Fin to Kaimana: defence Lesson (final)"]],skip:["Diamora in the Singing Caverns"],tip:["Matiki's cage can be on another island in some runs"]},
-{z:"Abandoned Prison → Solitary Confinement",lv:47,m:"e50,8 p50,40:Chapel b50,88:Forael",do:["Farm the Chapel Key, kill Forael"],get:[["Goddess of Justice: 30% life or mana flask recovery (swappable)"]],tip:["The Chapel is on the way down"]},
+{z:"Kedge Bay → Journey's End",rw:["Tujen also gives a Lv 13 uncut Skill Gem"],lv:47,m:"e10,85 r40,40:Ripped piece x90,14:Journey's End",do:["Ripped Map Piece (Dead Man's Chest)","Journey's End: Tujen, kill Hartlin, totems, Omniphobia"],get:[["Turn in to Tujen: +2 pts",{p:2}]]},
+{z:"Whakapanu Island",pick:["Kaom's Lesson is the safe default; Rakiata's suits armour or evasion builds once you have plenty (final)"],lv:47,m:"e10,85 r40,30:Frayed piece b70,70:Great White s88,20:Caverns",do:["Frayed Map Piece (Petrified Pirate)","Kill the Great White One: Shark Fin"],get:[["Shark Fin to Kaimana: defence Lesson (final)"]],skip:["Diamora in the Singing Caverns"],tip:["Matiki's cage can be on another island in some runs"]},
+{z:"Abandoned Prison → Solitary Confinement",pick:["Life recovery for life builds, mana for mana-hungry casters (swappable)"],lv:47,m:"e50,8 p50,40:Chapel b50,88:Forael",do:["Farm the Chapel Key, kill Forael"],get:[["Goddess of Justice: 30% life or mana flask recovery (swappable)"]],tip:["The Chapel is on the way down"]},
 {z:"Shrike Island",lv:48,m:"e10,85 r30,30:Ragged piece b80,20:Scourge",do:["Ragged Map Piece (Corpse Nest, near the end)","Scourge of the Skies is the only goal"]},
-{z:"Eye of Hinekora → Halls → Trial",lv:49,m:"e10,85 p40,50:Tests c70,30:CP r86,14:Silent Hall",do:["Free Matiki, pass the 3 tests","Halls of the Dead: 3 trials, kill Yama (Silver Coin)"],get:[["Silent Hall: +5% max mana"],["3 tattoos: +5 attribute or +5% res each (final)"],["Silver Coin to Navali: +2 pts",{p:2}]],tip:["Silent Hall is behind a checkpoint near the end of the Eye"]},
+{z:"Eye of Hinekora → Halls → Trial",pick:["Tattoos: resistance unless you need the attribute for gear or gems (final)"],lv:49,m:"e10,85 p40,50:Tests c70,30:CP r86,14:Silent Hall",do:["Free Matiki, pass the 3 tests","Halls of the Dead: 3 trials, kill Yama (Silver Coin)"],get:[["Silent Hall: +5% max mana"],["3 tattoos: +5 attribute or +5% res each (final)"],["Silver Coin to Navali: +2 pts",{p:2}]],tip:["Silent Hall is behind a checkpoint near the end of the Eye"]},
 {z:"Plunder's Point",lv:51,do:["Give Makoru the 4 map pieces, finish the expedition: Runeforging unlocked"]},
-{z:"Arastas → The Excavation",lv:52,m:"e10,85 p40,30:Bell p70,60:Bell b88,14:Benedictus",do:["Ring the two bells (Town Square, Cliffside)","One long dig site down to Torvian and Benedictus"]},
+{z:"Arastas → The Excavation",rw:["Bells: 3 Exalted or 3 Regal Orbs"],lv:52,m:"e10,85 p40,30:Bell p70,60:Bell b88,14:Benedictus",do:["Ring the two bells (Town Square, Cliffside)","One long dig site down to Torvian and Benedictus"]},
 {z:"Ngakanu → Heart of the Tribe",lv:53,m:"e10,85 p40,50:Ruhaki b85,20:Tavakai",do:["Check Ruhaki's shop, then kill Tavakai","Sail to Oriath"]}
 ]},
 {n:5,name:"Act 5",sub:"Return to Oriath",lvl:"54–60",tgt:"60 at Lumerius",
@@ -186,15 +186,15 @@ build:["Spend the +40 spirit on a new aura or buff", "Fire-resistant bosses here
 s:[
 {z:"Oriath Harbour",lv:54,m:"e10,85 p40,60:Ships b80,20:Odyg",do:["Head inland to the city walls, free Cedrus, kill Odyg"],tip:["Key and chest on the empty ships (The Admiral, Fair Marylene)"]},
 {z:"The Hideaway (town)",lv:54,do:["Talk to Cedrus, the Hooded One, Elwynian","Return here for each reward: Vial, Thrax's book, Elwynian's gem"]},
-{z:"Slums of Theopolis",lv:54,m:"e10,85 s50,30:Ursea x90,50:Cisterns",do:["No waypoint: clear straight to the Cisterns"],skip:["Ursea"]},
+{z:"Slums of Theopolis",rw:["Ursea (optional): Greater Jeweller's Orb"],lv:54,m:"e10,85 s50,30:Ursea x90,50:Cisterns",do:["No waypoint: clear straight to the Cisterns"],skip:["Ursea"]},
 {z:"The Cisterns",lv:55,m:"e10,85 r50,50:Waterwheel b85,20:Vermin Lord",do:["Destroy the roach nest on the waterwheel (marked on the map)","Kill the Vermin Lord"],get:[["Mysterious Vial from Elwynian: +5% max life"]]},
 {z:"Plaza of Patrons → Grand Arena",lv:56,m:"e10,85 p40,50:Cedrus s20,14:Grand Arena x90,14:Pantheon",do:["Summon Cedrus in the plaza","Grand Arena (dead end): kill Thrax, pick up Veronica"],get:[["Book from Cedrus: +2 pts",{p:2}]],skip:["Profane Colossus"]},
 {z:"Eternal Pantheon",lv:56,m:"e10,85 p50,50:Statues r80,20:Innocence",do:["Find the Temple of Innocence, speak to Innocence"],skip:["8-statue chest and Phanos <span class=rs>fire resistant</span>"]},
-{z:"Hallowed Tombs → Blighted Crypt",lv:56,m:"e10,85 s80,80:Blighted Crypt x90,14:Gardens",do:["Side path to the Blighted Crypt: clear the waves, kill the Revulsion"],get:[["Gemcrust Skull: +40 spirit",{s:40}]]},
+{z:"Hallowed Tombs → Blighted Crypt",rw:["Elwynian in the Hideaway: Lv 13 uncut Skill Gem"],lv:56,m:"e10,85 s80,80:Blighted Crypt x90,14:Gardens",do:["Side path to the Blighted Crypt: clear the waves, kill the Revulsion"],get:[["Gemcrust Skull: +40 spirit",{s:40}]]},
 {z:"Gardens → Fallen Estates → Den",lv:57,m:"e10,85 p40,50:Bedroom s80,80:Den x90,14:Gate",do:["Run straight through the Gardens","Estates: read the book in the bedroom, then the Den of Pleasure"],get:[["Armando <span class=rs>fire resistant</span>: +2 pts",{p:2}]],skip:["Hedge Maze"]},
 {z:"Estate of the High Templar",lv:58,m:"e50,92 p14,66:Bust p86,66:Bust p14,36:Bust p86,36:Bust b50,10:Siro",do:["2 busts on each side of floors 1 and 2; plinths in the 3rd-floor dining hall","Kill Siro <span class=rs>fire resistant</span>"]},
-{z:"Undercroft → Cradle → Procession",lv:59,m:"e10,85 b40,40:Paulius b85,20:Nero",do:["Find the exit to the Cradle; kill Paulius, then Nero"],skip:["Rafe in the Makeshift Prison"]},
-{z:"Noble Terraces → Square",lv:60,m:"e10,85 b50,50:Magnus p70,30:Lever b90,10:Lumerius",do:["Kill Magnus, ring 3 bells for orbs, pull the lever for the Sea Gate","Kill Lumerius (chaos weak)"],tip:["Report Dear Veronica to Cedrus before Lumerius"]}
+{z:"Undercroft → Cradle → Procession",rw:["Nero: Lesser Jeweller's Orb"],lv:59,m:"e10,85 b40,40:Paulius b85,20:Nero",do:["Find the exit to the Cradle; kill Paulius, then Nero"],skip:["Rafe in the Makeshift Prison"]},
+{z:"Noble Terraces → Square",rw:["3 bells: Orb of Alchemy, Orb of Chance, Greater Regal Orb"],lv:60,m:"e10,85 b50,50:Magnus p70,30:Lever b90,10:Lumerius",do:["Kill Magnus, ring 3 bells for orbs, pull the lever for the Sea Gate","Kill Lumerius (chaos weak)"],tip:["Report Dear Veronica to Cedrus before Lumerius"]}
 ]},
 {n:6,name:"Act 6",sub:"The Finale",lvl:"61–65",tgt:"64–65 at the Beast",
 must:["Oriana +2 pts","Doryani after the Beast +2 pts (check /passives)"],
@@ -244,7 +244,7 @@ function map(m){
  return`<svg class="mp" viewBox="0 0 280 160" role="img" aria-label="Schematic zone map"><rect x="2" y="2" width="276" height="156" rx="14" fill="var(--map)" stroke="var(--mapl)" stroke-width="2"/>${side}<path d="${d}" stroke="var(--ember)" stroke-width="2.5" stroke-dasharray="6 4" fill="none" stroke-linecap="round"/>${P.map(p=>`<g transform="translate(${p.x},${p.y})">${IC[p.t]}</g>`).join("")}${lab}</svg><div class="cap">Typical pattern, not exact</div>`}
 const li=(k,c,t)=>`<li><b class="k ${c}">${k}</b>${t}</li>`;
 function card(s,cur){
- const L=[...(s.do||[]).map(t=>li("Do","do",t)),...(s.get||[]).map(g=>li("Get","get",g[0])),...(s.tip||[]).map(t=>li("Tip","tip",t)),...(s.skip||[]).map(t=>li("Skip","skip",t)),...(s.bld||[]).map(t=>li("Build","bld",t))].join("");
+ const L=[...(s.do||[]).map(t=>li("Do","do",t)),...(s.get||[]).map(g=>li("Get","get",g[0])),...(s.rw||[]).map(t=>li("Reward","rw",t)),...(s.pick||[]).map(t=>li("Choose","pk",t)),...(s.tip||[]).map(t=>li("Tip","tip",t)),...(s.skip||[]).map(t=>li("Skip","skip",t)),...(s.bld||[]).map(t=>li("Build","bld",t))].join("");
  return`<div class="step${s.m||MM[s.z]?"":" nomap"}${done[s.id]?" done":""}${cur?" cur":""}" id="${s.id}">${MM[s.z]?`<div>${MM[s.z].map(e=>mini(e[0],e[1],e[2])).join("")}<div class="cap">Real minimap outline (one layout variant)</div></div>`:s.m?`<div>${map(s.m)}</div>`:""}<div><div class="sh"><h3><span class="n">${s.i+1}</span>${s.z}<small>lvl ${s.lv}</small></h3><label class="ck"><input type="checkbox" data-id="${s.id}"${done[s.id]?" checked":""}>Done</label></div><ul class="ln">${L}</ul></div></div>`}
 function render(){
  const nx=steps.find(s=>!done[s.id]);
